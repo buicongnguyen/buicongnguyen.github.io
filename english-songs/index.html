@@ -10,9 +10,9 @@ h3{font-size:14px;color:var(--acc);margin:.8em 0 .1em}.ly p{margin:0}</style>
 <p>Short sing-along songs for learning everyday English. Tap play, sing along, and open the lyrics to read the words.</p>
 <main id=list></main>
 <!-- Song data. To add a song or a take, add an entry here: {"title", "teaches", "takes": [{"id", "file"}], "lyrics": ["## Verse 1", "line", ...]}.
-     TODO(Good Morning): the nursery-rhyme remake is pending. Encode its take as good-morning-<id>.m4a in this folder,
-     add {"id": "<id>", "file": "good-morning-<id>.m4a"} to the first song's takes, drop the candidates that are not kept,
-     replace its lyrics, and remove its "todo" line. -->
+     TODO(Good Morning): owner's final pick is pending (nursery 2A recommended, nursery 1A backup, older 1A/1B/2A).
+     After the pick: keep that take in the first song's takes, delete the others (and their .m4a files), drop "older_lyrics"
+     if no older take stays, and remove its "todo" line. -->
 <script type=application/json id=songs>
 [
  {
@@ -20,20 +20,57 @@ h3{font-size:14px;color:var(--acc);margin:.8em 0 .1em}.ly p{margin:0}</style>
   "teaches": "Morning words: sun, sky, ducks, river, train, hens. Saying good morning.",
   "takes": [
    {
+    "id": "N2A",
+    "label": "Nursery 2A (recommended)",
+    "file": "good-morning-nursery-2a.m4a"
+   },
+   {
+    "id": "N1A",
+    "label": "Nursery 1A",
+    "file": "good-morning-nursery-1a.m4a"
+   },
+   {
     "id": "1A",
+    "label": "Older version 1A",
     "file": "good-morning-1a.m4a"
    },
    {
     "id": "1B",
+    "label": "Older version 1B",
     "file": "good-morning-1b.m4a"
    },
    {
     "id": "2A",
+    "label": "Older version 2A",
     "file": "good-morning-2a.m4a"
    }
   ],
-  "todo": "Nursery-rhyme remake coming: add its take here and drop the candidates you do not keep.",
+  "todo": "Final pick pending: keep one take and remove the others.",
   "lyrics": [
+   "## Verse 1",
+   "Wake up, wake up",
+   "The sun is up",
+   "The duck says quack",
+   "Quack, quack, quack",
+   "## Chorus",
+   "Good morning, good morning",
+   "Good morning to you",
+   "Good morning, good morning",
+   "Good morning to you",
+   "## Verse 2",
+   "The cat says mew",
+   "Mew, mew, mew",
+   "Grandpa drinks his tea",
+   "One, two, three",
+   "## Chorus",
+   "Good morning, good morning",
+   "Good morning to you",
+   "Good morning, good morning",
+   "Good morning to you",
+   "## Outro",
+   "Good morning to you"
+  ],
+  "older_lyrics": [
    "## Verse 1",
    "The sun is up",
    "The sky is blue",
@@ -339,7 +376,7 @@ for(const s of JSON.parse(document.getElementById('songs').textContent)){
   const h=document.createElement('h2');h.textContent=s.title;sec.append(h);
   const t=document.createElement('p');t.className='teach';t.textContent=s.teaches;sec.append(t);
   for(const k of s.takes){
-    if(s.takes.length>1){const p=document.createElement('p');p.className='take';p.textContent='Take '+k.id;sec.append(p)}
+    if(s.takes.length>1){const p=document.createElement('p');p.className='take';p.textContent=k.label||('Take '+k.id);sec.append(p)}
     const a=document.createElement('audio');a.controls=true;a.preload='none';a.src=k.file;sec.append(a);
   }
   if(s.todo){const p=document.createElement('p');p.className='todo';p.textContent=s.todo;sec.append(p)}
@@ -347,6 +384,12 @@ for(const s of JSON.parse(document.getElementById('songs').textContent)){
     const d=document.createElement('details'),sm=document.createElement('summary');sm.textContent='Lyrics';d.append(sm);
     const ly=document.createElement('div');ly.className='ly';
     for(const l of s.lyrics){const e=document.createElement(l.startsWith('## ')?'h3':'p');e.textContent=l.replace(/^## /,'');ly.append(e)}
+    d.append(ly);sec.append(d);
+  }
+  if(s.older_lyrics){
+    const d=document.createElement('details'),sm=document.createElement('summary');sm.textContent='Lyrics (older versions)';d.append(sm);
+    const ly=document.createElement('div');ly.className='ly';
+    for(const l of s.older_lyrics){const e=document.createElement(l.startsWith('## ')?'h3':'p');e.textContent=l.replace(/^## /,'');ly.append(e)}
     d.append(ly);sec.append(d);
   }
   list.append(sec);
