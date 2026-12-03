@@ -1,0 +1,354 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>English Songs</title>
+<style>:root{--bg:#f7f8fb;--fg:#1d2230;--mut:#5f6880;--card:#fff;--acc:#3757d6}
+@media (prefers-color-scheme:dark){:root{--bg:#12141b;--fg:#e9ecf5;--mut:#a0a8c0;--card:#1c2030;--acc:#8aa2ff}}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;margin:0 auto;padding:16px;max-width:760px}
+h1{color:var(--acc);margin-bottom:0}.song{background:var(--card);border-radius:14px;padding:12px 16px;margin:14px 0;box-shadow:0 1px 4px #0002}
+h2{margin:.2em 0;font-size:20px}.teach{color:var(--mut);margin:.2em 0 .6em}audio{width:100%;min-height:44px}.take{font-size:14px;color:var(--mut);margin:.6em 0 .1em}
+.todo{font-size:14px;color:var(--mut);font-style:italic}details{margin-top:.6em}summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--acc);font-weight:600}
+h3{font-size:14px;color:var(--acc);margin:.8em 0 .1em}.ly p{margin:0}</style>
+<h1>English Songs</h1>
+<p>Short sing-along songs for learning everyday English. Tap play, sing along, and open the lyrics to read the words.</p>
+<main id=list></main>
+<!-- Song data. To add a song or a take, add an entry here: {"title", "teaches", "takes": [{"id", "file"}], "lyrics": ["## Verse 1", "line", ...]}.
+     TODO(Good Morning): the nursery-rhyme remake is pending. Encode its take as good-morning-<id>.m4a in this folder,
+     add {"id": "<id>", "file": "good-morning-<id>.m4a"} to the first song's takes, drop the candidates that are not kept,
+     replace its lyrics, and remove its "todo" line. -->
+<script type=application/json id=songs>
+[
+ {
+  "title": "Good Morning, Little Village",
+  "teaches": "Morning words: sun, sky, ducks, river, train, hens. Saying good morning.",
+  "takes": [
+   {
+    "id": "1A",
+    "file": "good-morning-1a.m4a"
+   },
+   {
+    "id": "1B",
+    "file": "good-morning-1b.m4a"
+   },
+   {
+    "id": "2A",
+    "file": "good-morning-2a.m4a"
+   }
+  ],
+  "todo": "Nursery-rhyme remake coming: add its take here and drop the candidates you do not keep.",
+  "lyrics": [
+   "## Verse 1",
+   "The sun is up",
+   "The sky is blue",
+   "The ducks swim in the river",
+   "The cat is on the wall",
+   "## Chorus",
+   "Good morning, good morning",
+   "Good morning to you",
+   "Good morning, good morning",
+   "Good morning to you",
+   "## Verse 2",
+   "The train is here",
+   "The hens say hi",
+   "The children walk to school",
+   "The bread is warm",
+   "## Chorus",
+   "Good morning, good morning",
+   "Good morning to you",
+   "Good morning, good morning",
+   "Good morning to you",
+   "## Outro",
+   "Good morning to you"
+  ]
+ },
+ {
+  "title": "My Morning",
+  "teaches": "Time-order words: first, then, next, after that, finally. A morning routine.",
+  "takes": [
+   {
+    "id": "3A",
+    "file": "my-morning.m4a"
+   }
+  ],
+  "lyrics": [
+   "## Verse 1",
+   "First I wake up and stretch my arms",
+   "Then I go to the toilet",
+   "Next I wash my face",
+   "And I brush my teeth",
+   "## Chorus",
+   "First, then, next, after that",
+   "One step, two steps, here we go",
+   "First, then, next, and finally",
+   "Off to school, hello",
+   "## Verse 2",
+   "After that I get dressed",
+   "Then I help make breakfast and eat",
+   "Next I pack my school bag",
+   "I put my shoes on and say goodbye",
+   "## Chorus",
+   "First, then, next, after that",
+   "One step, two steps, here we go",
+   "First, then, next, and finally",
+   "Off to school, hello",
+   "## Outro",
+   "Finally I walk to school"
+  ]
+ },
+ {
+  "title": "My Evening",
+  "teaches": "Time-order words for the evening: come home, wash, eat, bath, bed.",
+  "takes": [
+   {
+    "id": "4C",
+    "file": "my-evening.m4a"
+   }
+  ],
+  "lyrics": [
+   "## Verse 1",
+   "First I come home and take my shoes off",
+   "Then I wash my hands",
+   "Next I help to cook",
+   "And I set the table",
+   "## Chorus",
+   "First, then, next, after that",
+   "Step by step, the day is done",
+   "First, then, next, and finally",
+   "Good night, everyone",
+   "## Verse 2",
+   "After that we eat and wash the dishes",
+   "Then I take a bath",
+   "Next I brush my teeth and put on pyjamas",
+   "We read a story in bed",
+   "## Chorus",
+   "First, then, next, after that",
+   "Step by step, the day is done",
+   "First, then, next, and finally",
+   "Good night, everyone",
+   "## Outro",
+   "Finally I go to sleep"
+  ]
+ },
+ {
+  "title": "At the Corner Shop",
+  "teaches": "Shopping: \"Can I have ..., please?\" \"How much is it?\" \"Thank you.\"",
+  "takes": [
+   {
+    "id": "2B",
+    "file": "corner-shop.m4a"
+   }
+  ],
+  "lyrics": [
+   "## Verse 1",
+   "The door goes ding, I walk inside",
+   "My friend says hello",
+   "Rice balls, milk and bread",
+   "Here they are in a row",
+   "## Chorus",
+   "Can I have a rice ball, please?",
+   "Here you are, here you are",
+   "How much is it? Three dollars",
+   "Thank you very much",
+   "## Verse 2",
+   "I want some milk, it is cold",
+   "I want some bread, it is warm",
+   "I pay at the counter",
+   "I say thank you and wave",
+   "## Chorus",
+   "Can I have a rice ball, please?",
+   "Here you are, here you are",
+   "How much is it? Three dollars",
+   "Thank you very much",
+   "## Outro",
+   "Thank you, see you soon"
+  ]
+ },
+ {
+  "title": "Letters at the Post Office",
+  "teaches": "Letter, stamp, parcel, scale: \"I have a letter for my friend.\"",
+  "takes": [
+   {
+    "id": "3B",
+    "file": "post-office.m4a"
+   }
+  ],
+  "lyrics": [
+   "## Verse 1",
+   "I have a letter for my friend",
+   "I walk to the post office",
+   "The lady says good morning",
+   "The red box is by the door",
+   "## Chorus",
+   "A stamp, a stamp, one stamp please",
+   "I write the name, I write the town",
+   "Into the box, the letter goes",
+   "Fly away, fly away",
+   "## Verse 2",
+   "I have a little parcel too",
+   "It is heavy, it is blue",
+   "She puts it on the scale",
+   "Two dollars, thank you",
+   "## Chorus",
+   "A stamp, a stamp, one stamp please",
+   "I write the name, I write the town",
+   "Into the box, the letter goes",
+   "Fly away, fly away",
+   "## Outro",
+   "Fly away, little letter"
+  ]
+ },
+ {
+  "title": "Market Day",
+  "teaches": "Food words and counting one to six: \"How much is it? It is five.\"",
+  "takes": [
+   {
+    "id": "4A",
+    "file": "market-day.m4a"
+   }
+  ],
+  "lyrics": [
+   "## Verse 1",
+   "It is market day today",
+   "Apples red and carrots orange",
+   "Fish and rice and tea",
+   "Come and see, come and see",
+   "## Chorus",
+   "One, two, three, buy one for me",
+   "Four, five, six, put it in the bag",
+   "How much is it? It is five",
+   "Market day, market day",
+   "## Verse 2",
+   "The cook grills the corn",
+   "The baker sells the bread",
+   "The cow is mooing on the farm",
+   "Everyone is here",
+   "## Chorus",
+   "One, two, three, buy one for me",
+   "Four, five, six, put it in the bag",
+   "How much is it? It is five",
+   "Market day, market day",
+   "## Outro",
+   "See you next market day"
+  ]
+ },
+ {
+  "title": "Trip Day",
+  "teaches": "Packing words: map, list, bag, hat, sunscreen, towel, raincoat; order words.",
+  "takes": [
+   {
+    "id": "5C",
+    "file": "trip-day.m4a"
+   }
+  ],
+  "lyrics": [
+   "## Verse 1",
+   "First we look at the map and the weather",
+   "Then we make a list",
+   "Next we pack the bag",
+   "Water, rice balls, snacks and a hat",
+   "## Chorus",
+   "Pack it, pack it, in the bag",
+   "Sunscreen, towel, raincoat too",
+   "Check the list and lock the door",
+   "A trip for me and you",
+   "## Verse 2",
+   "After that we take the train",
+   "Then we play at the lake",
+   "We put our trash in the trash bag",
+   "And finally we come home and unpack",
+   "## Chorus",
+   "Pack it, pack it, in the bag",
+   "Sunscreen, towel, raincoat too",
+   "Check the list and lock the door",
+   "A trip for me and you",
+   "## Outro",
+   "A trip for me and you"
+  ]
+ },
+ {
+  "title": "Festival Night",
+  "teaches": "Colours and \"Look up!\": lanterns, fireworks, fireflies, drums.",
+  "takes": [
+   {
+    "id": "5B",
+    "file": "festival-night.m4a"
+   }
+  ],
+  "lyrics": [
+   "## Verse 1",
+   "Lanterns red and lanterns gold",
+   "Hang along the river",
+   "Takoyaki, hot and round",
+   "Blow on it, it is hot",
+   "## Chorus",
+   "Look up, look up, fireworks",
+   "Red and green and blue",
+   "Hand in hand, we watch the sky",
+   "Festival night with you",
+   "## Verse 2",
+   "Fireflies are flying low",
+   "Drums are going boom, boom",
+   "Friends are wearing summer clothes",
+   "Everyone is smiling",
+   "## Chorus",
+   "Look up, look up, fireworks",
+   "Red and green and blue",
+   "Hand in hand, we watch the sky",
+   "Festival night with you",
+   "## Outro",
+   "Festival night with you"
+  ]
+ },
+ {
+  "title": "Snow in the Village",
+  "teaches": "Winter clothes and weather: \"It is cold.\" \"I put on my hat and coat.\"",
+  "takes": [
+   {
+    "id": "6B",
+    "file": "snow-day.m4a"
+   }
+  ],
+  "lyrics": [
+   "## Verse 1",
+   "Snow is falling, soft and white",
+   "On the roof and on the tree",
+   "I put on my hat and coat",
+   "And my boots, one, two, three",
+   "## Chorus",
+   "It is cold, it is cold",
+   "Snow in the village",
+   "Hot tea, hot oden",
+   "Warm in the winter",
+   "## Verse 2",
+   "We make a snowman by the bridge",
+   "With a carrot for a nose",
+   "The kitten looks out the window",
+   "The river is very slow",
+   "## Chorus",
+   "It is cold, it is cold",
+   "Snow in the village",
+   "Hot tea, hot oden",
+   "Warm in the winter",
+   "## Outro",
+   "Warm in the winter"
+  ]
+ }
+]
+</script>
+<script>
+const list=document.getElementById('list');
+for(const s of JSON.parse(document.getElementById('songs').textContent)){
+  const sec=document.createElement('section');sec.className='song';
+  const h=document.createElement('h2');h.textContent=s.title;sec.append(h);
+  const t=document.createElement('p');t.className='teach';t.textContent=s.teaches;sec.append(t);
+  for(const k of s.takes){
+    if(s.takes.length>1){const p=document.createElement('p');p.className='take';p.textContent='Take '+k.id;sec.append(p)}
+    const a=document.createElement('audio');a.controls=true;a.preload='none';a.src=k.file;sec.append(a);
+  }
+  if(s.todo){const p=document.createElement('p');p.className='todo';p.textContent=s.todo;sec.append(p)}
+  if(s.lyrics&&s.lyrics.length){
+    const d=document.createElement('details'),sm=document.createElement('summary');sm.textContent='Lyrics';d.append(sm);
+    const ly=document.createElement('div');ly.className='ly';
+    for(const l of s.lyrics){const e=document.createElement(l.startsWith('## ')?'h3':'p');e.textContent=l.replace(/^## /,'');ly.append(e)}
+    d.append(ly);sec.append(d);
+  }
+  list.append(sec);
+}
+</script></html>
