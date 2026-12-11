@@ -1,0 +1,44 @@
+Frontier Command voice packs (frontier-voices/v1/)
+==========================================================
+
+What these files are
+--------------------
+The spoken lines of the browser RTS "Frontier Command", published here so the game can keep them on a
+player's device (Settings > Sound > Voices offline). They are byte for byte the MP3 sprites the game ships in
+its own voices/ folder, at the same relative paths; manifest.json lists every file with its size, SHA-256 and
+language. Only English and Vietnamese voices are in this folder.
+
+  meridian, ashfall, sunward, wardens, veil   unit replies (select / move / attack) and announcer lines of a
+                                             faction
+  story-<mission>[-2]                        the story lines of one campaign or Chronicle mission
+  hero/<faction>, hero/wings                 the Hero radio: Skywing's pilot, the base steward, the wingmates
+  commander/cmd-<faction>                    the commander squad's replies in the pilot's voice
+  vi/..., hero/vi/..., commander/vi/...      the same packs in Vietnamese
+
+How they were made
+------------------
+All synthesised locally on the owner's GPU. No cloud service, no cloned or imitated person, no reference
+recording. Each line was processed per faction (radio band, drive, crackle, ring modulation, chorus, room) and
+encoded to MP3 (mono, 24 kHz, 32 kbps). Only these MP3s are published; no model or engine is.
+
+English
+  Kokoro-82M (hexgrad, https://huggingface.co/hexgrad/Kokoro-82M), stock voice packs only (am_michael,
+  af_bella, bm_george, bm_lewis, am_fenrir, af_heart, am_echo, bf_alice, af_nicole, bf_isabella, af_sarah,
+  am_puck, bm_fable, af_aoede, bf_emma, am_onyx, af_kore, af_nova; Hero radio pilots af_sky, bm_daniel,
+  am_puck, am_eric, bf_lily).
+  Licence: the Kokoro-82M model card carries the licence tag "apache-2.0" and calls the weights
+  "Apache-licensed". The engine's phonemiser (misaki, espeak-ng fallback) was used locally only.
+
+Vietnamese
+  VieNeu-TTS v3 Turbo (pnnbao-ump/VieNeu-TTS-v3-Turbo, https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo,
+  code https://github.com/pnnbao97/VieNeu-TTS), its bundled preset voices only (no voice cloning): Hải Đăng,
+  Xuân Vĩnh, Thái Sơn, Quốc Tuấn, Đoan Trang (units), Mai Anh (announcer); story speakers Ngọc Huyền, Hải Đăng,
+  Xuân Vĩnh, Thục Đoan, Đoan Trang, Thanh Bình, Trúc Ly, Ngọc Linh; Hero radio pilots Trúc Ly, Thiện Minh,
+  Adam bựa, Phạm Tuyên, Quỳnh Anh.
+  Licence: Apache License 2.0 for the code, the model weights and the preset-voice assets. The model card's
+  "Usage Rights & Licensing FAQ" states that audio generated with the preset voices may be used in commercial
+  and monetized content without additional licence or fee, and that the speakers behind the preset voices
+  granted consent for AI training and synthetic speech (checked again on 2026-12-11). Third-party component:
+  MOSS-Audio-Tokenizer-Nano (OpenMOSS-Team), Apache-2.0. The engine's built-in audio watermark was left on.
+
+These clips are machine-made speech.
