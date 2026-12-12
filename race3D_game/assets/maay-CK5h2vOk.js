@@ -1,0 +1,222 @@
+import{i as H,g as T,t as w,c as O,P as y,R as j,p as A,M as $,o as G,f as U,e as u,s as z}from"./index-C-D0EXZT.js";import{m as K,r as b}from"./mode-qE5zbr23.js";import"./three-BrJBZ2fW.js";const J={vi:"Tiếng Việt",en:"English",ko:"한국어",zh:"简体中文",ja:"日本語",ru:"Русский"},D=Object.entries(J).map(([a,e])=>`<option value="${a}" lang="${a}" translate="no">${e}</option>`).join(""),V=`Rooftop Race|루프톱 레이스|天台竞速|屋上レース|Гонки на крыше
+Language|언어|语言|言語|Язык
+Free practice|자유 연습|自由练习|フリー練習|Тренировка
+Settings|설정|设置|設定|Настройки
+Today's prizes|오늘의 경품|今日奖品|本日の賞品|Призы дня
+Sample prizes|경품 예시|奖品示例|賞品の例|Примеры призов
+Fruit tea|과일차|水果茶|フルーツティー|Фруктовый чай
+Race boosts|가속 아이템|加速道具|加速アイテム|Ускорители
+Try the race|체험 레이스 시작|开始试跑|レースを体験|Начать заезд
+Preview|미리보기|试玩|プレビュー|Демоверсия
+Race against 5 bots. Live tournaments and prizes are available at the café.|봇 5명과 달려보세요. 실시간 대회와 경품은 카페에서만 제공됩니다.|与 5 名电脑对手比赛。联网锦标赛和领奖仅限店内。|5人のAIと競走。対戦大会への参加と賞品の受け取りは店内限定です。|Гонка с 5 ботами. Турниры с другими гостями и призы доступны в кафе.
+Sample ticket · No cash value|샘플 쿠폰 · 교환 불가|样票 · 不可兑换|見本券・引き換え不可|Образец купона · Без обмена
+Course|코스|赛道|コース|Трасса
+Live|경기 중|比赛中|開催中|Идёт заезд
+Closed|종료|已结束|終了|Завершено
+Race full|정원 마감|人数已满|満員|Мест нет
+Nickname|닉네임|昵称|ニックネーム|Никнейм
+Table|테이블|桌号|テーブル|Стол
+Register to race|대회 참가 신청|报名参赛|大会に登録|Записаться на гонку
+· Keep this tab open to auto-join, even during practice.|· 연습 중에도 이 화면을 열어 두면 자동 참가합니다.|· 请保持本页开启，练习中也会自动参赛。|・練習中もこの画面を開いたままにすると自動で参加できます。|· Оставьте вкладку открытой для автоматического старта даже во время тренировки.
+Loading…|불러오는 중…|加载中…|読み込み中…|Загрузка…
+Guest standings|참가자 순위|玩家排名|参加者順位|Места гостей
+Guest rank|참가자 순위|玩家名次|参加者順位|Место среди гостей
+Practice|연습|练习|練習|Тренировка
+Tournament results|대회 결과|比赛结果|大会結果|Итоги турнира
+Active in another tab|다른 탭에서 진행 중|已在其他标签页打开|別のタブでプレイ中|Открыто в другой вкладке
+Back to lobby|로비로 돌아가기|返回大厅|ロビーに戻る|В лобби
+Did not finish|미완주|未完赛|未完走|Не финишировал
+Unranked|순위 미반영|不计排名|順位なし|Вне зачёта
+PRIZE TICKET|경품 교환권|兑奖券|賞品引換券|ПРИЗОВОЙ КУПОН
+Expired|만료|已过期|期限切れ|Истёк
+Redeemed|교환 완료|已兑换|引換済み|Погашен
+Show at the counter within 14 days|14일 내 카운터에 제시하세요|请在 14 天内到柜台出示|14日以内にカウンターでご提示ください|Покажите на кассе в течение 14 дней
+The café tournament is disabled.|현재 대회가 열리지 않았습니다.|店内比赛未开放。|大会は現在開催されていません。|Турнир в кафе отключён.
+Reconnecting…|다시 연결 중…|正在重连…|再接続中…|Повторное подключение…
+Impact|충돌|碰撞|衝突|Удар
+Item ready|아이템 준비|道具就绪|アイテム準備完了|Предмет готов
+Find your line|경로를 정하세요|选择路线|ラインを選ぼう|Выберите траекторию
+Find your line. Sprint in bursts. Jump fallen timber.|진로를 잡고 짧게 가속하세요. 쓰러진 나무를 뛰어넘으세요.|选好路线，分段冲刺，跳过倒木。|コースを選び、短く加速して倒木を跳び越えよう。|Выберите путь, ускоряйтесь рывками и перепрыгивайте брёвна.
+Steer against the current. Dive under driftwood.|물살을 거슬러 조종하고 유목 아래로 잠수하세요.|逆流调整方向，潜水避开浮木。|流れに逆らって泳ぎ、流木の下に潜ろう。|Плывите против течения и ныряйте под брёвна.
+Keep momentum. Hop to evade impacts. Chase the finish.|속도를 유지하고 점프로 충돌을 피하세요.|保持速度，跳跃躲避碰撞，冲向终点。|スピードを保ち、ジャンプで衝突を避けてゴールへ。|Держите скорость и прыгайте через препятствия до финиша.
+The wild is yours|힘차게 출발하세요|尽情驰骋|駆け抜けよう|Вперёд по трассе
+Race settings|레이스 설정|比赛设置|レース設定|Настройки гонки
+Your race / your pace|나만의 속도로|随心竞速|自分のペースで|В своём темпе
+Save settings|설정 저장|保存设置|設定を保存|Сохранить
+Back to the race|경기 계속|继续比赛|レースに戻る|Продолжить
+Back to the room|대기실로|返回房间|ルームに戻る|Вернуться в зал
+Recover checkpoint|체크포인트 복귀|返回检查点|チェックポイントに戻る|К контрольной точке
+Restart race|다시 시작|重新开始|やり直す|Заново
+Second penalty|초 페널티|秒罚时|秒ペナルティ|сек. штрафа
+Race paused|일시 정지|比赛暂停|一時停止|Пауза
+Paused|일시 정지|已暂停|一時停止|Пауза
+Pause|정지|暂停|一時停止|Пауза
+Gameplay|게임플레이|玩法|ゲームプレイ|Игра
+Auto-run / accelerate|자동 가속|自动加速|自動加速|Авторазгон
+Gentle keyboard steering|부드러운 키 조향|平滑键盘转向|なめらかなキー操作|Плавное управление
+Display & camera|화면 및 카메라|显示与镜头|表示とカメラ|Экран и камера
+Graphics|그래픽|画质|画質|Графика
+Automatic (recommended)|자동 (권장)|自动（推荐）|自動（推奨）|Авто (рекомендуется)
+High · full detail|높음 · 고화질|高 · 全部细节|高・高画質|Высокая детализация
+Light · phones and older PCs|가벼움 · 모바일 및 구형 PC|轻量 · 手机及旧电脑|軽量・スマホと旧型PC|Для телефонов и старых ПК
+Low · battery saver|낮음 · 배터리 절약|低 · 省电|低・省電力|Экономия заряда
+Racer models|캐릭터 모델|角色模型|選手モデル|Модели гонщиков
+Standard|표준|标准|標準|Обычные
+HD for you|내 캐릭터 HD|本人高清|自分のみHD|HD для себя
+HD for everyone|모두 HD|全员高清|全員HD|HD для всех
+Reduced camera motion|카메라 흔들림 줄이기|减少镜头晃动|カメラの揺れを軽減|Меньше тряски
+Camera style|카메라 시점|镜头视角|カメラ視点|Камера
+Classic (default)|기본 시점|经典（默认）|クラシック（標準）|Классика
+Kart close-up|카트 근접|卡丁车近景|カート視点|Вблизи
+Sound & language|소리 및 언어|声音和语言|音と言語|Звук и язык
+Race audio|게임 소리|比赛音效|レース音|Звуки гонки
+Music|음악|音乐|音楽|Музыка
+Mobile control guide|모바일 조작법|手机操作指南|スマホ操作ガイド|Управление на телефоне
+Rivals|상대|对手|ライバル|Соперники
+Braking|감속 중|刹车中|減速中|Торможение
+Mobile controls|모바일 조작|手机操作|スマホ操作|Управление
+Choose your layout. Each keeps its own tuning. Both accelerate automatically.|조작 방식을 선택하세요. 각각의 설정이 저장되며 자동으로 가속합니다.|请选择布局。每种布局单独保存设置，均自动加速。|操作方法を選択します。設定は個別に保存され、どちらも自動加速します。|Выберите схему. У каждой свои настройки и авторазгон.
+Comfort Pad|편안한 패드|舒适摇杆|快適パッド|Удобный
+Classic Pad|기본 패드|经典摇杆|固定パッド|Классика
+Floating steering · brake with one thumb|한 손 조향 및 제동|浮动转向与单指刹车|片手で操作とブレーキ|Руль и тормоз одним пальцем
+Your original fixed pad and button layout|기존 고정 패드와 버튼|原始固定摇杆和按钮|従来の固定パッドとボタン|Фиксированный руль и кнопки
+Steering sensitivity|조향 감도|转向灵敏度|操作感度|Чувствительность
+Steering thumb|조향 위치|转向手指|操作する指|Сторона руля
+Button size|버튼 크기|按钮大小|ボタンサイズ|Размер кнопок
+Left|왼쪽|左|左|Слева
+Right|오른쪽|右|右|Справа
+Large|크게|大|大|Большие
+Reset this layout|배치 초기화|重置布局|配置をリセット|Сбросить схему
+Tap on / off|탭 전환|点击开关|タップで切替|Переключать
+Energy control|체력 사용|体力控制|体力管理|Расход сил
+Race overview|경기 개요|比赛概览|レース概要|Обзор гонки
+Map + standings|지도 및 순위|地图和排名|マップと順位|Карта и места
+Loop|순환|环线|周回|Кольцо
+Canyon Crossing|협곡 횡단|穿越峡谷|渓谷横断|Через каньон
+Alpine Rush|알프스 질주|高山冲刺|アルプス疾走|Альпийская гонка
+Ember Badlands|불꽃 황무지|余烬荒原|残り火の荒野|Пустошь
+Glacier Gauntlet|빙하 도전|冰川挑战|氷河の試練|Ледник
+Sunspire Rally|태양봉 랠리|日峰拉力赛|太陽峰ラリー|Солнечное ралли
+Tempest Islands|폭풍의 섬|风暴群岛|嵐の島々|Острова бурь
+Trailhead|출발 지점|山径起点|登山口|Начало тропы
+Riverbreak|강 건너기|横渡河流|川渡り|Переправа
+Full throttle|최고 속력|全速前进|全開走行|Полный газ
+Snowline|설선|雪线|雪線|Снеговая линия
+Summit Soar|정상 비행|山顶飞翔|頂上飛行|Над вершиной
+Avalanche Road|눈사태 길|雪崩公路|雪崩街道|Снежная трасса
+Red Sand Run|붉은 모래 질주|红沙冲刺|赤砂の疾走|Красные пески
+Oasis Regatta|오아시스 요트 경주|绿洲帆船赛|オアシスレガッタ|Регата в оазисе
+Sunset Flats|노을 평원|日落平原|夕暮れの平原|Закатная равнина
+Frostline|서리길|霜线|霜の道|Иней
+Icewall|빙벽|冰墙|氷壁|Ледяная стена
+Valley Rally|계곡 랠리|山谷拉力赛|渓谷ラリー|Ралли в долине
+Dune Sprint|모래언덕 질주|沙丘冲刺|砂丘ダッシュ|Спринт по дюнам
+Canyon Slalom|협곡 슬라롬|峡谷回转|峡谷スラローム|Слалом в каньоне
+Archway Rally|아치 랠리|拱门拉力赛|アーチラリー|Ралли под арками
+Island Trail|섬길|海岛小径|島の小道|Островная тропа
+Island Regatta|섬 요트 경주|海岛帆船赛|島のレガッタ|Островная регата
+Coastal Rally|해안 랠리|海岸拉力赛|海岸ラリー|Береговое ралли
+Fly the compact wings down the valley. Dive under birds. Use stored Turbo for extra pace.|계곡을 날며 급강하로 새를 피하고 터보로 가속하세요.|飞过山谷，俯冲避开飞鸟，用涡轮加速。|谷を飛び、急降下で鳥を避け、ターボで加速しよう。|Летите по долине, ныряйте под птиц и используйте турбо.
+Choose the nearest sailboat. Steer around logs and birds. Brake to slow; duck to evade.|가까운 배를 타고 통나무와 새를 피하세요. 감속하거나 몸을 숙이세요.|选择最近的帆船，避开浮木和鸟。刹车减速，低头躲避。|近くの船に乗り、流木と鳥を避けよう。減速したり、かがんで回避。|Выберите парусник. Обходите брёвна и птиц, тормозите и пригибайтесь.
+Follow the holds. Jump to climb faster and evade rocks.|발판을 따라 점프해 빠르게 오르고 돌을 피하세요.|沿支点跳跃，加速攀爬并避开岩石。|足場に沿って跳び、岩を避けて素早く登ろう。|Прыгайте с опоры на опору и избегайте камней.
+Lean into the open lane. Brake before debris. Boost uses energy.|빈 차선으로 가고 장애물 앞에서 감속하세요. 가속은 체력을 소모합니다.|驶入空车道，遇障碍提前刹车。加速消耗体力。|空いたレーンを走り、障害物の手前で減速。加速は体力を消費します。|Держитесь свободной полосы. Тормозите перед обломками. Разгон расходует силы.
+Tap or drag|탭 / 드래그|点按或拖动|タップ・ドラッグ|Жми или веди
+Tap on|탭 켜기|点击开启|タップでオン|Вкл.
+Tap off|탭 끄기|点击关闭|タップでオフ|Выкл.
+Position|순위|名次|順位|Место
+Pos|순위|名次|順位|Место
+Stage|구간|赛段|区間|Этап
+Complete|진행률|完成|進捗|Пройдено
+Done|진행|进度|進捗|Путь
+Energy|체력|体力|体力|Силы
+Time|시간|时间|時間|Время
+To finish|남은 거리|距终点|残り|До финиша
+To next stage|다음 구간까지|距下一段|次の区間まで|До этапа
+On foot|달리기|跑步|ラン|Пешком
+Steer|조향|转向|ハンドル|Руль
+Brake|브레이크|刹车|ブレーキ|Тормоз
+Jump|점프|跳跃|ジャンプ|Прыжок
+Dive|잠수|潜水|潜る|Нырок
+Duck|숙이기|下蹲|かがむ|Присесть
+Hop|점프|跃起|ジャンプ|Прыжок
+Boost|가속|加速|加速|Разгон
+Trap|함정|陷阱|トラップ|Ловушка
+Hit|타격|击打|アタック|Удар
+Shove|밀기|推开|押す|Толчок
+Bump|충돌|撞击|体当たり|Удар
+Scare|쫓기|吓退|追い払う|Спугнуть
+Deflect|막기|格挡|はじく|Отбить
+Break|깨기|破坏|壊す|Сломать
+No target|대상 없음|无目标|対象なし|Нет цели
+Not ready|대기 중|未就绪|準備中|Зарядка
+Ready|준비|就绪|準備完了|Готово
+Packs|팩|加速包|パック|Запасы
+Hold|누르기|按住|長押し|Держать
+Run|달리기|跑步|走る|Бег
+Swim|수영|游泳|泳ぐ|Плавание
+Drive|운전|驾驶|運転|За рулём
+Fly|비행|飞行|飛ぶ|Полёт
+Sail|항해|帆船|帆走|Парус
+Climb|등반|攀爬|登る|Подъём
+Go|출발|出发|スタート|Старт
+You|나|你|自分|Вы
+Finish|결승점|终点|ゴール|Финиш
+Race progress|진행 상황|比赛进度|進行状況|Ход гонки
+Race map|지도|地图|マップ|Карта
+Drift|드리프트|漂移|ドリフト|Дрифт
+Bike|바이크|摩托车|バイク|Мото
+Car|자동차|汽车|車|Авто
+Water Drop|물방울|水滴|水滴|Капля
+Nets|그물|网|ネット|Сети
+Pace|속도|速度|速度|Скорость
+Obstacle|장애물|障碍|障害物|Преграда
+Dog bite|개 물림|被狗咬|犬にかまれた|Укус собаки
+Bird collision|새 충돌|撞鸟|鳥と衝突|Удар птицы
+speed remaining|남은 속도|剩余速度|残り速度|скорости
+Touch to collect|닿으면 획득|碰触拾取|触れて入手|Коснитесь
+Steer left|왼쪽으로|向左|左へ|Влево
+Steer right|오른쪽으로|向右|右へ|Вправо
+Monsoon Coast|몬순 해안|季风海岸|モンスーン海岸|Берег муссонов
+Mangrove Dash|맹그로브 질주|红树林冲刺|マングローブ疾走|Мангровый спринт
+Floodwater|급류|洪流|急流|Поток
+Lighthouse Run|등대 질주|灯塔冲刺|灯台スプリント|К маяку`.split(`
+`).map(a=>a.split("|"));function Y(){const a=new Map;for(const[e,t]of["ko","zh","ja","ru"].entries()){const o=new Map(V.map(n=>[n[0].toLowerCase(),n[e+1]])),i=[...o.keys()].sort((n,r)=>r.length-n.length).map(n=>n.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")),l=new RegExp("(?<![a-z0-9_])(?:"+i.join("|")+")(?![a-z0-9_])","gi");a.set(t,n=>o.get(n.toLowerCase())??n.replace(l,r=>o.get(r.toLowerCase())??r))}H("maay-language",a,"vi")}const s=(a,e)=>T()==="vi"?a:w(e),Q=""+new URL("berry-hi1NFkTt.png",import.meta.url).href,W=""+new URL("chocolate-CbrqXjpC.png",import.meta.url).href,X=""+new URL("dipped-3JJGFC6V.png",import.meta.url).href,Z=""+new URL("logo-Ci3TUiam.png",import.meta.url).href,ee=""+new URL("poster-DgEpp2vj.png",import.meta.url).href,te=""+new URL("strawberries-DlGQ8VBJ.png",import.meta.url).href,ae=""+new URL("toppings-DlIhFh8M.png",import.meta.url).href,oe=Object.assign({"../../cafe/web/maay/berry.png":Q,"../../cafe/web/maay/chocolate.png":W,"../../cafe/web/maay/dipped.png":X,"../../cafe/web/maay/logo.png":Z,"../../cafe/web/maay/poster.png":ee,"../../cafe/web/maay/strawberries.png":te,"../../cafe/web/maay/toppings.png":ae}),g=a=>oe["../../cafe/web/maay/"+a+".png"],v=[...$,...$.slice(0,3)].map(({id:a,name:e},t)=>{const o=t>=$.length;return{id:o?a+"-loop":a,map:a,shape:o?"loop":"z",name:e+(o?" · Loop":"")}}),ie={easy:.81,normal:1,expert:1.12},se=5;function ne(a){const e=v.find(i=>i.id===a);if(!e)throw Error("Unknown rooftop course");const t=O(e.map,1,{activities:3,mode:"normal",shape:e.shape});Object.assign(y,{coffee:{...y.water,name:"Maay Coffee",model:"maay-coffee",multiplier:1.22,duration:6,energy:45,color:"#f6d1a5"},choco:{...y.water,name:"Choco Cup",model:"maay-choco",multiplier:1.26,duration:5,energy:35,color:"#c8ea6a"},tea:{...y.water,name:"Fruit tea",model:"boost-water",color:"#ffb537"},berry:{...y.water,name:"Choco Berry",model:"maay-berry",multiplier:1.32,duration:4,energy:25,color:"#ff6685"}});let o=0;for(const i of t.PICKUPS)i.type==="water"&&(i.type=["berry","tea","choco","coffee"][o++%4]);return t}function _(a,e,t=["YOU"]){const o=new j("standard",a,{field:t.length+se});for(const i of o.actors)i.id<t.length?(i.name=t[i.id],i.character={...i.character,skill:"wind"}):(i.name="NPC "+i.name,i.pace*=ie[e]);return o}const q=["action","attack","weapon","turbo","drop","net"];function re(a,e={}){const t={steering:A(a)};for(const o of["forward","brake","boost"])t[o]=a[o]===!0;for(const o of q)t[o]=a[o]===!0||e[o]===!0;return t}const ce="s x speed boosting energy exhausted turbos turboTime driftCharge driftDirection driftCooldown climbBoostTime climbBoost drops drenched dropImmune nets netted netImmune netCooldown slow slowFactor impactKind immune action ramp launchKind launchDuration launchHeight launchLip launchBoost actionCooldown attack attackSide attackCooldown bicycle cycle canopy boat vehicle jeep finish fallTime pickupIds hitIds power powerTime nudge friction contactCooldown split hitCount sportBoost".split(" ");function le(a,e,t){const o=i=>i===t?0:i===0?t:i;a.time=e.time,a.state=e.state,a.countdown=e.countdown,e.rows.forEach((i,l)=>{const n=a.actors[o(l)];ce.forEach((r,p)=>n[r]=i[p])}),a.wildlife.clear();for(const[i,l]of e.dogs)a.wildlife.set(i,{...l,source:a.course.HAZARDS.find(n=>n.id===i),target:o(l.target)});a.actionEffects=new Map(e.effects),a.actionBursts=e.bursts.map(i=>({...i,attacker:o(i.attacker),targetId:o(i.targetId)})),a.dropCooldown=e.cooldown,a.waterDrop=e.drop&&{...e.drop,owner:o(e.drop.owner),target:o(e.drop.target)},a.projectiles=e.nets.map(i=>({...i,owner:o(i.owner)}))}const E="maay-guest",F=`<img class="maay-logo" src="${g("logo")}" alt="maay rooftop Đà Nẵng">`,d=new URLSearchParams(location.search).get("maay")==="preview"||location.hostname.endsWith(".github.io");function de(){const a=Date.now(),e=new Date(a+7*36e5).toISOString().slice(0,10),t=new URLSearchParams(location.search).get("course"),o=v.find(i=>i.id===t)?.id??"monsoon";return{enabled:!0,now:a,day:e,track:o,phase:"open",time:"19:30",at:0,difficulty:"normal",count:0,prizes:[],tickets:[],results:[]}}function M(){const a=s("Trà trái cây","Fruit tea");return[a+" + Choco Berry",a,"Choco Berry"]}async function C(a,e){const t=await fetch("/api/maay"+(e?"/join":""),{method:e?"POST":"GET",cache:"no-store",headers:{"content-type":"application/json","x-cafe-player":a},body:e&&JSON.stringify(e),signal:AbortSignal.timeout(4500)}),o=await t.json();if(!t.ok)throw Error(o.error);return o}function R(a){const e=a.expired,t=location.origin+"/owner#coupon="+a.code;return`<article class="maay-ticket">
+    <small>MAAY ROOFTOP · ${s("PHIẾU TRÚNG THƯỞNG","PRIZE TICKET")}</small>
+    <strong>#${a.place} · ${u(a.prize)}</strong>
+    <div>${u(a.name)} · ${s("Bàn","Table")} ${u(a.desk)} · ${a.day}</div>
+    ${a.used||e?"":`<img src="/qr.svg?text=${encodeURIComponent(t)}" alt="QR">`}
+    <b>${a.code}</b>
+    ${a.used?s("Đã đổi","Redeemed"):e?s("Hết hạn","Expired"):s("Xuất trình tại quầy trong 14 ngày","Show at the counter within 14 days")}
+  </article>`}class L{constructor(e,t){this.token=e,this.room=t,this.course=ne(t.track),this.skew=t.now-Date.now()}token;room;brand=K(g("logo"));languageOptions=D;guest="";desk="";course;get racer(){return this.newRace().player.character}practiceTime=0;live=!1;lent;root=document.createElement("section");loaded=!1;pending=!1;displaced=!1;socket;seat=0;current;packet;lastFrame=0;sent=0;pad={};skew=0;rendered="";static async open(){if(Y(),d)return new L("",de());let e="";try{e=localStorage.getItem(E)||""}catch{}const t=await C(e);if(!t.enabled)throw Error(s("Quán chưa bật phòng giải.","The café tournament is disabled."));return new L(e,t)}product(e){return["berry","choco","coffee","tea"].find(t=>e.startsWith(y[t].name))??""}newRace(){return _(this.course,this.room.difficulty)}async start(){return this.loaded&&!this.live}ready(){this.loaded=!0,this.draw(),this.refresh()}mount(e,t){this.lent=e,document.body.classList.add("maay-mode","cafe-mode"),this.root.id="maay",this.root.translate=!1,this.root.classList.toggle("maay-preview",d),this.root.setAttribute("role","dialog"),this.root.setAttribute("aria-label","maay rooftop"),document.body.append(this.root);const o=document.getElementById("toast");o.style.setProperty("--maay-berry","url('"+g("berry")+"')"),o.style.setProperty("--maay-choco","url('"+g("chocolate")+"')"),this.draw();const i=d?void 0:setInterval(()=>{this.refresh()},1200),l=d?void 0:setInterval(()=>this.timer(),250),n=G(()=>this.draw());t.addEventListener("abort",()=>{clearInterval(l),clearInterval(i),n(),this.socket?.close(),this.root.remove()})}timer(){const e=this.root.querySelector("time"),t=Math.max(0,Math.ceil((this.room.at-Date.now()-this.skew)/1e3));e&&(e.textContent=[Math.floor(t/3600),Math.floor(t/60)%60,t%60].map(o=>String(o).padStart(2,"0")).join(":")),!t&&this.room.phase==="open"&&this.refresh(),this.live&&this.current&&performance.now()-this.lastFrame>3e3&&!this.displaced&&["countdown","racing"].includes(this.current.state)&&(this.current.event(s("Đang kết nối lại…","Reconnecting…"),"hit"),this.socket?.close(),this.socket=void 0,this.lastFrame=performance.now())}async refresh(){if(d||this.pending||this.displaced&&this.live)return;const e=this.token;this.pending=!0;try{const t=await C(this.token);if(this.token!==e)return;if(!t.enabled||t.track!==this.room.track||t.day!==this.room.day)return location.reload();this.room=t,this.skew=t.now-Date.now(),t.phase==="live"&&t.you&&!t.you.place&&this.loaded&&!this.socket&&!this.displaced&&this.connect(),this.live&&this.current&&(t.phase==="done"||t.you?.place)&&!this.packet&&!["finished","finishing"].includes(this.current.state)&&(this.current.state="finished"),this.draw();const o=this.root.querySelector("#maay-offline");o&&(o.hidden=!0)}catch{const t=this.root.querySelector("#maay-offline");t&&(t.hidden=!1)}finally{this.pending=!1}}connect(){const e=this.socket=new WebSocket((location.protocol==="https:"?"wss://":"ws://")+location.host+"/api/maay/live");e.onopen=()=>e.send(JSON.stringify({token:this.token})),e.onmessage=t=>{if(this.socket!==e)return;const o=JSON.parse(t.data);if(this.lastFrame=performance.now(),o.names){if(this.seat=o.seat,this.live)return;const i=this.current=_(this.course,this.room.difficulty,o.names),l=i.actors;[l[0],l[this.seat]]=[l[this.seat],l[0]],l.forEach((n,r)=>n.id=r),Object.assign(i,{guestCount:o.names.length}),i.start(),this.live=!0,document.body.classList.add("maay-live"),this.lent.startLive(i)}else this.packet=o},e.onclose=t=>{this.socket===e&&(this.socket=void 0,this.displaced=t.code===4001,this.displaced&&(this.current&&(this.current.state="finished"),this.packet=void 0),this.refresh())}}step(e,t,o){if(e.state==="finished")return;if(e.state==="finishing")return e.step(o);this.pad=re(t,this.pad);const i=performance.now(),l=this.socket;l?.readyState===1&&l.bufferedAmount<4096&&(i-this.sent>=32||i-this.sent>=8&&q.some(r=>this.pad[r]))&&(l.send(JSON.stringify(this.pad)),this.sent=i,this.pad={});const n=e.player;if(this.packet){const r={speed:n.speed,power:n.power,duration:n.powerTime,hits:n.hitCount,stage:e.stage.id,turbo:n.turboTime,state:e.state,pickups:n.pickupIds.length};if(le(e,this.packet,this.seat),this.packet=void 0,r.state==="countdown"&&e.state==="racing"&&e.event("GO · maay rooftop","info","go"),n.hitCount>r.hits&&e.event(s("Va chạm","Impact"),"hit"),e.stage.id!==r.stage&&e.event(e.stage.name,"stage"),n.power&&(n.power!==r.power||n.powerTime>r.duration)){const p=y[n.power];e.event(p.name+" +"+Math.round((p.multiplier-1)*100)+"%","reward","maay")}else n.pickupIds.length>r.pickups&&e.event(s("Đã lấy vật phẩm","Item ready"),"reward");n.turboTime>r.turbo&&e.event("TURBO","reward","boost"),n.finish!==null&&(e.state="finishing",Object.assign(e,{finishMotion:[{actor:n,speed:r.speed,distance:U(e.course)*.8}]}),this.socket?.close(),this.refresh())}else if(e.state==="racing"&&i-this.lastFrame<65)for(const r of e.actors)r.finish===null&&(r.s=Math.min(e.course.stageAt(r.s).end-.001,r.s+r.speed*o))}showResults(){const e=this.live,t=e&&this.displaced?s("Đã mở trên thẻ khác","Active in another tab"):e||this.guest?s("Kết quả giải","Tournament results"):s("Tập luyện","Practice");this.lent.show(`<div class="maay-results">${F}<h2>${t}</h2><div id="maay-place"></div>
+      <button class="primary" id="maay-back">${s("Về phòng","Back to lobby")}</button></div>`,"maay-results"),document.getElementById("maay-back").onclick=()=>{this.live=!1,document.body.classList.remove("maay-live"),this.current=void 0,this.lent.leave(),this.draw()},this.rendered="",this.draw()}ranking(){return this.room.results.map(e=>`<div class="maay-row"><b>#${e.place}</b> ${u(e.name)} <small>${b(e.time)}</small></div>`).join("")}draw(){if(!this.lent)return;const{now:e,...t}=this.room,o=document.getElementById("maay-place");document.body.style.setProperty("--pad-tap",JSON.stringify(w("TAP OR DRAG"))),document.body.style.setProperty("--pad-braking",JSON.stringify(w("BRAKING"))),document.title=s("Đua trên mây","Rooftop Race")+" · maay rooftop Đà Nẵng";const i=JSON.stringify([t,T(),this.loaded,!!o,this.live,this.displaced]);if(i===this.rendered)return;this.rendered=i;const l=t.tickets.find(c=>c.day===t.day),n=t.you?.place?`<b>${s("Hạng khách","Guest rank")} #${t.you.place} · ${b(t.you.time)}</b>`:"";o&&(o.innerHTML=this.live?this.displaced?"":(n||s("Chưa về đích","Did not finish"))+(l?R(l):"")+this.ranking():b(Math.round(this.practiceTime*1e3))+" · "+s("Không tính giải","Unranked")),d&&o&&this.guest&&(o.innerHTML=`<article class="maay-ticket"><small>${s("Phiếu mẫu · Không có giá trị đổi quà","Sample ticket · No cash value")}</small>
+        <strong>${M()[0]}</strong><div>${u(this.guest)} · ${s("Bàn","Table")} ${u(this.desk)} · ${t.day}</div>
+        <b>${b(Math.round(this.practiceTime*1e3))}</b></article>`);const r=t.phase==="open",p=v.find(c=>c.id===t.track),B=this.root.querySelector("form"),x=this.root.querySelector(".maay-products")?.open,k=r&&!t.you&&t.count<20;this.root.firstChild||(this.root.innerHTML=`<div class="maay-panel">
+      <div id="maay-info"></div><div id="maay-signup"></div>
+      <p hidden id="maay-offline"></p>
+      <div id="maay-actions"></div></div>`),this.root.querySelector("#maay-offline").textContent=s("Đang kết nối lại…","Reconnecting…");const N=this.root.querySelector("#maay-info");if(N.innerHTML=`<div class="maay-head">${F}<div><small>ĐÀ NẴNG · WILDLINE</small>
+      <h1>${s("Đua trên mây","Rooftop Race")}</h1></div>
+      <select id="maay-lang" aria-label="${s("Ngôn ngữ","Language")}">${D}</select></div>
+      ${d?`<div class="maay-demo"><b>${s("Bản chơi thử","Preview")}</b> ${s("Đua với 5 đối thủ máy. Thi đấu trực tiếp và nhận quà tại quán.","Race against 5 bots. Live tournaments and prizes are available at the café.")}</div>
+      <label class="maay-route"><img alt="" src="./previews/scenery/${p.map}.webp">
+        <span>${s("Đường đua","Course")} · ${(this.course.LENGTH/1e3).toFixed(2)} km
+        <select id="maay-course">${v.map(c=>`<option value="${c.id}" ${c===p?"selected":""}>${w(c.name)}</option>`).join("")}</select></span>
+      </label>`:`<div class="maay-time"><div><small>${t.day.split("-").reverse().join("/")} · ICT</small><strong>${t.time}</strong></div>
+        <div><small>${p.name} · ${t.count}/20 + 5 NPC</small>
+        ${r?"<time></time>":"<b>"+(t.phase==="live"?s("Đang đua","Live"):s("Đã kết thúc","Closed"))+"</b>"}</div></div>
+      `}
+      <h3>${d?s("Quà tặng mẫu","Sample prizes"):s("Quà hôm nay","Today's prizes")}${d?" · 19:30 ICT":""}</h3>
+      ${(d?M():t.prizes).map((c,h)=>`<div class="maay-row"><b>0${h+1}</b><span>${u(c)}</span></div>`).join("")}
+      ${t.you?`<p class="maay-ok">✓ ${u(t.you.name)} · ${s("Bàn","Table")} ${u(t.you.desk)} ${r?s("· Giữ trang mở để tự vào giải, kể cả lúc tập.","· Keep this tab open to auto-join, even during practice."):""}</p>`:r&&!k?s("Đã đủ chỗ","Race full"):""}
+      ${n}${l?R(l):""}`,!k)B?.remove();else if(!B){const c=this.root.querySelector("#maay-signup");c.innerHTML=`<form><label><span></span><input name="name" maxlength="16" required autocomplete="nickname"></label>
+        <label><span></span><input name="desk" maxlength="8" required></label>
+        <button id="maay-register"></button><output role="alert"></output></form>`;const h=c.querySelector("form");if(d){const f=document.createElement("details");f.append(document.createElement("summary"),h),c.append(f)}h.onsubmit=async f=>{if(f.preventDefault(),d){if(!this.loaded)return;const m=new FormData(h);this.guest=String(m.get("name")).trim(),this.desk=String(m.get("desk")).trim(),this.lent.pressStart();return}this.lent.unlock();const I=h.querySelector("button");I.disabled=!0;try{const m=new FormData(h),P=await C(this.token,{name:m.get("name"),desk:m.get("desk"),day:t.day});this.token=P.token,this.room=P.state;try{localStorage.setItem(E,this.token)}catch{}this.draw()}catch(m){I.disabled=!1,h.querySelector("output").textContent=m.message}}}if(k){const c=this.root.querySelectorAll("#maay-signup label span");c[0].textContent=s("Biệt danh","Nickname"),c[1].textContent=s("Số bàn","Table");const h=this.root.querySelector("#maay-register");h.textContent=s("Đăng ký thi đấu","Register to race"),d&&(this.root.querySelector("#maay-signup summary").textContent=h.textContent+" · "+s("Bản chơi thử","Preview"),h.textContent=s("Đua thử","Try the race"),h.disabled=!this.loaded)}this.root.querySelector("#maay-actions").innerHTML=`
+      <div class="maay-buttons"><button id="maay-practice" ${this.loaded?"":"disabled"}>${this.loaded?d?s("Đua thử","Try the race"):s("Tập luyện tự do","Free practice"):s("Đang tải…","Loading…")}</button>
+        <button id="maay-options">${s("Cài đặt","Settings")}</button></div>
+      ${t.tickets.filter(c=>c.day!==t.day).map(c=>`<details><summary>${c.day} · ${u(c.prize)}</summary>${R(c)}</details>`).join("")}
+      ${t.results.length?"<h3>"+s("Xếp hạng khách","Guest standings")+"</h3>"+this.ranking():""}
+      <details class="maay-products" ${x?"open":""}><summary>
+        <img src="${g("strawberries")}" alt=""> Choco Berry · ${s("Vật phẩm tăng tốc","Race boosts")}</summary>
+        <p>Choco Berry +32% · Choco Cup +26%<br>Maay Coffee +22% · ${s("Trà trái cây","Fruit tea")} +18%</p>
+        <div>${["berry","chocolate","toppings","dipped"].map(c=>`<img loading="lazy" src="${g(c)}" alt="maay rooftop">`).join("")}</div>
+        <img loading="lazy" src="${g("poster")}" alt="Choco Berry · 146–148 Lê Duy Đình, Đà Nẵng">
+      </details>`,document.getElementById("maay-practice").onclick=()=>{this.guest="",this.lent.pressStart()},document.getElementById("maay-options").onclick=()=>document.getElementById("top-settings").click();const S=this.root.querySelector("#maay-lang");if(S.value=T(),S.onchange=()=>z(S.value),d){const c=this.root.querySelector("#maay-course");c.onchange=()=>location.search="?maay=preview&course="+c.value}else this.timer()}}export{L as MaayMode};
