@@ -5,7 +5,13 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Đua trên mây · maay rooftop Đà Nẵng</title>
   <meta name="description" content="Thử đường đua của maay rooftop Đà Nẵng, nhặt Choco Berry để tăng tốc và về đích cùng 5 đối thủ.">
-  <meta http-equiv="refresh" content="0;url=../?maay=preview">
+  <noscript><meta http-equiv="refresh" content="0;url=../?maay=preview"></noscript>
+  <script>
+    const target = new URL("../?maay=preview", location.href);
+    const course = new URLSearchParams(location.search).get("course");
+    if (course) target.searchParams.set("course", course);
+    location.replace(target.href);
+  </script>
 </head>
 <body><a href="../?maay=preview">Chơi thử · maay rooftop</a></body>
 </html>
