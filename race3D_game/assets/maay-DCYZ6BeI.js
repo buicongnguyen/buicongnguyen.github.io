@@ -1,4 +1,4 @@
-import{i as K,g as I,t as v,c as J,P as f,R as V,n as O,a as Y,p as Q,M as $,m as W,e as m,o as X,f as Z,s as ee}from"./index-CY71TvIe.js";import{m as te,r as w}from"./mode-WWntev-x.js";import"./three-XtQRuOdQ.js";const oe={vi:"Tiếng Việt",en:"English",ko:"한국어",zh:"简体中文",ja:"日本語",ru:"Русский"},_=Object.entries(oe).map(([o,e])=>`<option value="${o}" lang="${o}" translate="no">${e}</option>`).join(""),ae=`Rooftop Race|루프톱 레이스|天台竞速|屋上レース|Гонки на крыше
+import{i as K,g as I,t as v,c as J,P as f,R as V,n as O,a as Y,p as Q,M as $,m as W,e as m,o as X,f as Z,s as ee}from"./index-BhPxfX-u.js";import{m as te,r as w}from"./mode-BgXHxPSZ.js";import"./three-XtQRuOdQ.js";const oe={vi:"Tiếng Việt",en:"English",ko:"한국어",zh:"简体中文",ja:"日本語",ru:"Русский"},_=Object.entries(oe).map(([o,e])=>`<option value="${o}" lang="${o}" translate="no">${e}</option>`).join(""),ae=`Rooftop Race|루프톱 레이스|天台竞速|屋上レース|Гонки на крыше
 Language|언어|语言|言語|Язык
 Your racer|내 선수|你的选手|レーサー|Ваш гонщик
 Previous racer|이전 선수|上一位选手|前のレーサー|Предыдущий гонщик
